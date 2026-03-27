@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Typing Speed Test Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Typing Speed Test ⌨️</h1>
+
+  <!-- Difficulty -->
+  <select id="difficulty" onchange="setDifficulty()">
+    <option value="easy">Easy</option>
+    <option value="medium">Medium</option>
+    <option value="hard">Hard</option>
+  </select>
+
+  <!-- Text Display (TOP) -->
+  <div class="text-display" id="text"></div>
+
+  <!-- Typing Area (BOTTOM) -->
+  <textarea id="input" placeholder="Type the above text here..."></textarea>
+
+  <!-- Progress -->
+  <div class="progress-bar">
+    <div id="progress"></div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats">
+    <p>⏱ Time: <span id="time">60</span>s</p>
+    <p>⚡ WPM: <span id="wpm">0</span></p>
+    <p>🎯 Accuracy: <span id="accuracy">100</span>%</p>
+  </div>
+
+  <!-- Buttons -->
+  <button onclick="resetTest()">Restart</button>
+  <button onclick="toggleTheme()">Toggle Theme</button>
+
+  <!-- Best Score -->
+  <h3>🏆 Best Score: <span id="best">0</span></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
